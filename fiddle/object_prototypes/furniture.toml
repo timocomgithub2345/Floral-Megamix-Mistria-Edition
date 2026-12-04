@@ -1,0 +1,26 @@
+[crop_faux_timo_heartrose]
+	[crop_faux_timo_heartrose.south]
+		sprite = "spr_decor_faux_crop_base_even_spring"
+		top_sprite = "spr_crop_mod_timo_heartrose_stage4"
+		offset = [8, 6]
+		top_sprite_depth_offset = 1
+		
+[crop_faux_timo_bloomtonniere]
+	[crop_faux_timo_bloomtonniere.south]
+		sprite = "spr_decor_faux_crop_base_even_spring"
+		top_sprite = "spr_crop_mod_timo_bloomtonniere_stage4"
+		offset = [8, 6]
+		top_sprite_depth_offset = 1
+		
+[crop_faux_timo_peony]
+	[crop_faux_timo_peony.south]
+		sprite = "spr_decor_faux_crop_base_odd_spring"
+		top_sprite = "spr_crop_mod_timo_peony_stage4"
+		offset = [8, 6]
+		top_sprite_depth_offset = 1
+		
+[crop_sign_mod_timo_heartrose]
+	bird_perch = [0, -20]
+	[crop_sign_mod_timo_heartrose.south]
+		sprite = "spr_furniture_crop_sign_mod_timo_heartrose_spring"
+		offset = [8, 10]

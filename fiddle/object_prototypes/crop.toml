@@ -1,0 +1,41 @@
+[mod_timo_heartrose]
+faux_crop = "crop_faux_timo_heartrose"
+   day_to_stage = [0, 1, 1, 2, 2, 3, 4]
+   sprites = [
+      "spr_crop_mod_timo_heartrose_seed",
+      "spr_crop_mod_timo_heartrose_stage1",
+      "spr_crop_mod_timo_heartrose_stage2",
+      "spr_crop_mod_timo_heartrose_stage3",
+	  "spr_crop_mod_timo_heartrose_stage4",
+   ]
+   seasons = ["spring"]
+   currency = 1
+
+[mod_timo_bloomtonniere]
+faux_crop = "crop_faux_timo_bloomtonniere"
+   day_to_stage = [0, 1, 2, 2, 3, 4]
+   sprites = [
+      "spr_crop_mod_timo_bloomtonniere_seed",
+      "spr_crop_mod_timo_bloomtonniere_stage1",
+      "spr_crop_mod_timo_bloomtonniere_stage2",
+      "spr_crop_mod_timo_bloomtonniere_stage3",
+	  "spr_crop_mod_timo_bloomtonniere_stage4",
+   ]
+   seasons = ["spring", "summer"]
+   currency = 1
+   
+[mod_timo_peony]
+faux_crop = "crop_faux_timo_peony"
+   day_to_stage = [0, 1, 1, 1, 2, 2, 2, 3, 3, 4]
+   harvest_time_enabled = true
+   sprites = [
+      "spr_crop_mod_timo_peony_seed",
+      "spr_crop_mod_timo_peony_stage1",
+      "spr_crop_mod_timo_peony_stage2",
+      "spr_crop_mod_timo_peony_stage3",
+	  "spr_crop_mod_timo_peony_stage4",
+   ]
+   seasons = ["summer"]
+   currency = 1
+   
+

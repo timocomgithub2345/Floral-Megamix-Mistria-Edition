@@ -1,0 +1,14 @@
+[crop_sign_mod_timo_heartrose]
+	name = "Heart Rose Sign"
+	description = "A wooden sign featuring a painted heart rose."
+	icon_sprite = "spr_ui_item_crop_sign_mod_timo_heartrose"
+	object = "crop_sign_mod_timo_heartrose"
+	crafting_level_requirement = 4
+	recipe = [
+		{ count = 10, item = "basic_wood" },
+		{ count = 1, item = "mod_timo_heartrose" },
+		{ hours = 0, minutes = 20 },
+	]
+	value = { bin = "self.recipe * 1.1", store = 250 }
+	tags = ["furniture", "spring_sign_set", "crop_signs"]
+

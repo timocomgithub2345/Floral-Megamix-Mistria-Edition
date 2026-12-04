@@ -1,0 +1,39 @@
+[crop_faux_timo_heartrose]
+	icon_sprite = "spr_ui_item_decor_crop_faux_timo_heartrose"
+	name = "Faux Heart Rose"
+	description = "A decorative faux heart rose."
+	object = "crop_faux_timo_heartrose"
+	tags = ["furniture", "farm_decor", "faux_spring_plants_set"]
+	value = { bin = "self.recipe*1.1" }
+	crafting_level_requirement = 16
+	recipe = [
+		{ count = 4, item = "mod_timo_heartrose" },
+		{ hours = 0, minutes = 40 },
+	]
+	
+[crop_faux_timo_bloomtonniere]
+	icon_sprite = "spr_ui_item_decor_crop_faux_timo_bloomtonniere"
+	name = "Faux Bloomtonniere"
+	description = "A decorative faux bloomtonniere."
+	object = "crop_faux_timo_bloomtonniere"
+	tags = ["furniture", "farm_decor", "faux_spring_plants_set", "faux_summer_plants_set"]
+	value = { bin = "self.recipe*1.1" }
+	crafting_level_requirement = 16
+	recipe = [
+		{ count = 4, item = "mod_timo_bloomtonniere" },
+		{ hours = 0, minutes = 40 },
+	]
+	
+[crop_faux_timo_peony]
+	icon_sprite = "spr_ui_item_decor_crop_faux_timo_peony"
+	name = "Faux Peony"
+	description = "A decorative faux peony."
+	object = "crop_faux_timo_peony"
+	tags = ["furniture", "farm_decor", "faux_summer_plants_set"]
+	value = { bin = "self.recipe*1.1" }
+	crafting_level_requirement = 16
+	recipe = [
+		{ count = 4, item = "mod_timo_peony" },
+		{ hours = 0, minutes = 40 },
+	]
+

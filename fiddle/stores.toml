@@ -1,0 +1,56 @@
+[general]
+	name = "General Store"
+[[general.categories]]
+		icon = "spr_ui_store_category_icon_seeds"
+
+		[general.categories.seasonal]
+			spring = [
+				{ item = "seed_mod_timo_heartrose", requirements = { repaired_general_store = true } },
+				{ item = "seed_mod_timo_bloomtonniere", requirements = { repaired_general_store = true } },
+			]
+			
+		[general.categories.seasonal]
+			summer = [
+				{ item = "seed_mod_timo_bloomtonniere", requirements = { repaired_general_store = true } },
+				{ item = "seed_mod_timo_peony", requirements = { repaired_general_store = true } },
+			]
+
+		[general.categories.seasonal]
+			fall = [
+				{ item = "seed_mod_timo_bloomtonniere", requirements = { repaired_general_store = true } },
+			]
+
+		[general.categories.seasonal]
+			winter = [
+				{ item = "seed_mod_timo_bloomtonniere", requirements = { repaired_general_store = true } },
+			]
+			
+			
+
+
+
+
+
+
+[[balor.categories]]
+		MOMIidentify = {icon = "spr_ui_store_category_icon_ingredients"}
+		MOMIaction = "merge"
+
+		random_stock = [
+			{ item = "mod_timo_heartrose" },
+			{ item = "mod_timo_bloomtonniere" },
+			{ item = "mod_timo_peony" },
+		]
+
+		
+[[balor.categories]]
+		MOMIidentify = {icon = "spr_ui_store_category_icon_seeds"}
+		MOMIaction = "merge"
+		
+		random_stock = [
+			{ item = "seed_mod_timo_heartrose", requirements = { repaired_carpenters_shop = true } },
+			{ item = "seed_mod_timo_bloomtonniere", requirements = { repaired_carpenters_shop = true } },
+			{ item = "seed_mod_timo_peony", requirements = { repaired_carpenters_shop = true } },
+		]
+		
+		
